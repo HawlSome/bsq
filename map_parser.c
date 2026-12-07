@@ -6,7 +6,7 @@
 /*   By: varandri <varandri@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 13:07:34 by varandri          #+#    #+#             */
-/*   Updated: 2026/12/07 13:39:02 by varandri         ###   ########.fr       */
+/*   Updated: 2026/12/07 14:03:36 by varandri         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,8 +55,8 @@ static int get_x_len(char *file_name)
     while ((b_read = read(fd, &ch, 1)) > 0)
     {
         if (ch == '\n')
+            len ++;
             break;
-        len ++;
     }
     close(fd);
     return len;
