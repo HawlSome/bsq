@@ -3,10 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: varandri <varandri@student.42.fr>          +#+  +:+       +#+        */
+/*   By: varandri <varandri@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 12:37:32 by varandri          #+#    #+#             */
-/*   Updated: 2026/12/07 12:37:33 by varandri         ###   ########.fr       */
+/*   Updated: 2026/12/08 22:28:28 by varandri         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "bsq.h"
+
+int	main(int argc, char **argv)
+{
+	(void) argc;
+	(void) argv;
+	return (0);
+}

@@ -6,7 +6,7 @@
 #    By: varandri <varandri@student.42antananari    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/08 22:08:58 by varandri          #+#    #+#              #
-#    Updated: 2026/12/08 22:23:21 by varandri         ###   ########.fr        #
+#    Updated: 2026/12/08 22:24:50 by varandri         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,8 +25,8 @@ all: $(NAME)
 $(NAME): $(OBJ)
 	ar -rcs $(NAME) $(OBJ)
 
-%.o: %.c
-	$(CC) $(FLAG) -c $< -o $@
+# %.o: %.c
+# 	$(CC) $(FLAG) -c $< -o $@
 
 clean:
 	rm -rf $(OBJ)
