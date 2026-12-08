@@ -6,7 +6,7 @@
 #    By: varandri <varandri@student.42antananari    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/08 21:27:13 by varandri          #+#    #+#              #
-#    Updated: 2026/12/08 21:47:27 by varandri         ###   ########.fr        #
+#    Updated: 2026/12/08 22:21:18 by varandri         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,21 +25,21 @@ GNL = $(GNL_DIR)/gnl.a
 all: $(NAME)
 
 $(NAME): $(OBJ) $(GNL)
-	@S(CC) $(FLAG) $(OBJ) $(GNL) -o $(NAME)
+	$(CC) $(FLAG) $(OBJ) $(GNL) -o $(NAME)
 
 $(GNL):
-	@$(MAKE) -C $(GNL_DIR)
+	$(MAKE) -C $(GNL_DIR)
 
 %.o: %.c bsq.h
-	@$(CC) $(FLAG) -c $< -o $@
+	$(CC) $(FLAG) -c $< -o $@
 
 clean:
-# 	@$(MAKE) clean -C $(GNL_DIR)
-	@rm -rf $(OBJ)
+	$(MAKE) clean -C $(GNL_DIR)
+	rm -rf $(OBJ)
 
 fclean: clean
-# 	@$(MAKE) fclean -C $(GNL_DIR)
-	@rm -rf $(NAME)
+	$(MAKE) fclean -C $(GNL_DIR)
+	rm -rf $(NAME)
 
 re: fclean all
 
